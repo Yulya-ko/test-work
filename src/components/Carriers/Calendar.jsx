@@ -110,10 +110,10 @@ export default function Calendar() {
           </Typography>
 
           <Box sx={{ display: "flex", gap: 1 }}>
-            <IconButton size="small" sx={{ color: "#4640DE" }}>
+            <IconButton size="small" sx={{ color: "#bbefeeff" }}>
               <ArrowBackIosNewIcon fontSize="small" />
             </IconButton>
-            <IconButton size="small" sx={{ color: "#4640DE" }}>
+            <IconButton size="small" sx={{ color: "#bbefeeff" }}>
               <ArrowForwardIosIcon fontSize="small" />
             </IconButton>
           </Box>
@@ -122,6 +122,7 @@ export default function Calendar() {
         <Box
           sx={{
             display: "flex",
+            alignItems: "center",
             justifyContent: "space-between",
             mb: 1,
           }}
